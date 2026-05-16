@@ -1,0 +1,20 @@
+# ConfigMap for the web application
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-config
+data:
+  POSTGRES_HOST: db-service
+  POSTGRES_PORT: "5432"
+  POSTGRES_DB: myappdb
+
+---
+# Secret for the web application
+apiVersion: v1
+kind: Secret
+metadata:
+  name: web-secret
+type: Opaque
+data:
+  POSTGRES_USER: YW5uZQ==
+  POSTGRES_PASSWORD: Y2hhbmdlbWU=
