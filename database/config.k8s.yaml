@@ -1,0 +1,18 @@
+# ConfigMap for the web application
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: db-config
+data:
+  POSTGRES_DB: myappdb
+
+---
+# Secret for the web application
+apiVersion: v1
+kind: Secret
+metadata:
+  name: db-secret
+type: Opaque
+data:
+  POSTGRES_USER: YW5uZQ==
+  POSTGRES_PASSWORD: Y2hhbmdlbWU=
