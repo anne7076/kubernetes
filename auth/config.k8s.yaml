@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: keycloak-config
+data:
+  KC_DB: postgres
+  KC_DB_URL: "jdbc:postgresql://db-service:5432/keycloak"
+  KC_HOSTNAME: localhost
+  KC_HTTP_ENABLED: "true"
+  KC_HEALTH_ENABLED: "true"
+
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: keycloak-secret
+type: Opaque
+data:
+  KC_DB_USERNAME: YW5uZQ==
+  KC_DB_PASSWORD: Y2hhbmdlbWU=
+  KEYCLOAK_ADMIN: YWRtaW4=
+  KEYCLOAK_ADMIN_PASSWORD: YWRtaW4=

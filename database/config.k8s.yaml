@@ -1,4 +1,4 @@
-# ConfigMap for the web application
+# ConfigMap for the database
 apiVersion: v1
 kind: ConfigMap
 metadata:
@@ -7,7 +7,7 @@ data:
   POSTGRES_DB: myappdb
 
 ---
-# Secret for the web application
+# Secret for the database
 apiVersion: v1
 kind: Secret
 metadata:

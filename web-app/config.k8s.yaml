@@ -8,6 +8,7 @@ data:
   POSTGRES_PORT: "5432"
   POSTGRES_DB: myappdb
 
+
 ---
 # Secret for the web application
 apiVersion: v1

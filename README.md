@@ -64,6 +64,6 @@ pre-requisite: kind installed
 - [Docker Compose documentation](https://docs.docker.com/compose/)
 - [Kubernetes documentation](https://kubernetes.io/docs/home/)
 - [Kind documentation](https://kind.sigs.k8s.io/docs/user/quick-start/)
-- [My notes on Kubernetes](./note.md)
+- [My notes on Kubernetes](./resources/note.md)
 
 ## License: MIT License
